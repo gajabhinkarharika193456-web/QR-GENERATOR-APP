@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>QR Mint | Instant QR Code Generator</title>
+    <!-- External Stylesheets & Libraries -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- QR Code Generation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="qr-app">
+        <div class="app-header">
+            <h1>
+                <i class="fas fa-qrcode"></i> 
+                QR Mint
+            </h1>
+            <div class="tagline">
+                Text, links, contacts, Wi-Fi → scannable QR in one click
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="input-field">
+                <label><i class="fas fa-pen-alt"></i> Enter any data (URL, message, number, etc.)</label>
+                <textarea id="qrDataInput" rows="3" placeholder="https://yourportfolio.com   |   +1 800 555 1234   |   meeting: code#42   |   Your text here..."></textarea>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-primary" id="generateQRBtn">
+                    <i class="fas fa-magic"></i> Generate QR
+                </button>
+                <button class="btn btn-download" id="downloadQRBtn">
+                    <i class="fas fa-download"></i> Save as PNG
+                </button>
+                <button class="btn btn-clear" id="clearAllBtn">
+                    <i class="fas fa-trash-alt"></i> Clear
+                </button>
+            </div>
+
+            <div class="qr-display">
+                <div class="qr-wrapper">
+                    <div id="qrcode-container"></div>
+                    <div class="status-badge" id="qrStatusMsg">
+                        <i class="fas fa-info-circle"></i> Ready — type & generate
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-footer">
+            <span><i class="fas fa-mobile-alt"></i> Scan with any camera</span>
+            <span><i class="fas fa-check-circle"></i> High contrast QR</span>
+            <span><i class="fas fa-save"></i> Download as PNG</span>
+        </div>
+    </div>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
